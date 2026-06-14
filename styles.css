@@ -1,0 +1,89 @@
+body{
+    background: linear-gradient(
+        135deg,
+        #ffe4f2,
+        #f4ddff,
+        #e8d8ff
+    );
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+
+#encabezado{
+    background: #c44ccf;
+    /*linear-gradient(
+        135deg,
+        #e2b5cc,
+        #d1c0da,
+        #ddc9f8
+    );*/
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+
+}
+.nombre{
+    font-size: 20px;
+    color: #ff7ebf;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 3px;
+    margin-top: -5px;
+}
+
+.seccion{
+    background: white;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+
+}
+
+span{
+    color: #c44ccf;
+    font-weight: bold;
+}
+
+
+
+.tabla-sueno{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.tabla-sueno th{
+    background: #c44ccf;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+}
+
+.tabla-sueno td{
+    padding: 12px;
+    border-bottom: 1px solid #e8d7f0;
+}
+
+.tabla-sueno tr:nth-child(even){
+    background-color: #faf2ff;
+}
+
+.tabla-sueno tr:hover{
+    background-color: #f5ddff;
+    transition: 0.3s;
+}
+
+img{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+
+    border-radius: 15px;
+
+    display: block;
+    margin: auto;
+}
